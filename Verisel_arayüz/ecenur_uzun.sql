@@ -1,0 +1,1 @@
+SELECT * FROM ecenur_uzun.urunler;
